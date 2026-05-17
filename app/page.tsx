@@ -13,7 +13,7 @@ export default function Home() {
 
       {/* Intro */}
       <div className="flex flex-col gap-4">
-        <h1 className="text-xl font-medium tracking-tight text-muted">Merge Cop at CodeRabbit</h1>
+        <h1 className="text-xl font-medium tracking-tight text-muted">Merge Cop @ CodeRabbit</h1>
         <div className="flex flex-col gap-4 text-base leading-7 text-muted max-w-prose">
           <p>
             Backend engineer by trade. I spend my days at{" "}
